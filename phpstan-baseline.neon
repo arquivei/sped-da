@@ -1,0 +1,1436 @@
+parameters:
+	ignoreErrors:
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$aFontTex\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$aFontTit\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$cUF\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$debugmode\\.$#"
+			count: 2
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$dom\\.$#"
+			count: 3
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$hPrint\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$hlinha\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$infPassageiro\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$infPassagem\\.$#"
+			count: 3
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$infProt\\.$#"
+			count: 2
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$infValorBPe\\.$#"
+			count: 8
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$infViagem\\.$#"
+			count: 8
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$logoAlign\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$nBP\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$numero_registro_dpec\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$orientacao\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$qrCodBPe\\.$#"
+			count: 2
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:\\$wPrint\\.$#"
+			count: 10
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\BPe\\\\Dabpe\\:\\:anfaveaDANFE\\(\\)\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Constructor of class NFePHP\\\\DA\\\\BPe\\\\Dabpe has an unused parameter \\$emitToken\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Constructor of class NFePHP\\\\DA\\\\BPe\\\\Dabpe has an unused parameter \\$idToken\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Constructor of class NFePHP\\\\DA\\\\BPe\\\\Dabpe has an unused parameter \\$urlQR\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Undefined variable\\: \\$fonteDABPE$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Undefined variable\\: \\$yTex3$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Variable \\$chBPe on left side of \\?\\? always exists and is not nullable\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Variable \\$fonteDABPE in empty\\(\\) is never defined\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Variable \\$tPagNome might not be defined\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Variable \\$tipo might not be defined\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Variable \\$xtpDesconto might not be defined\\.$#"
+			count: 1
+			path: src/BPe/Dabpe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacanc\\:\\:\\$retCancCTe\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\Dacanc\\:\\:format\\(\\)\\.$#"
+			count: 3
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacanc.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacce\\:\\:\\$CNPJDest\\.$#"
+			count: 2
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacce\\:\\:\\$CPFDest\\.$#"
+			count: 2
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$aereo\\.$#"
+			count: 5
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$cteProc\\.$#"
+			count: 3
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$enderToma\\.$#"
+			count: 5
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$infOutros\\.$#"
+			count: 5
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$lota\\.$#"
+			count: 7
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$protCTe\\.$#"
+			count: 4
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$toma\\.$#"
+			count: 20
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:\\$wCanhoto\\.$#"
+			count: 21
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:modalDutoviario\\(\\)\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:pTextBox90\\(\\)\\.$#"
+			count: 3
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:canhoto\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:compValorServ\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:convertUnidTrafego\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:descricaoCarga\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:destinatario\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:docCompl\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:docOrig\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:docOrigContinuacao\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:expedidor\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:impostos\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:modalAereo\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:modalAquaviario\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:modalFerr\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:modalRod\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:monta\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:observacao\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:recebedor\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:remetente\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Dacte\\:\\:tomador\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$ICMSp might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$ICMSs might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$field in isset\\(\\) always exists and is not nullable\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$object in empty\\(\\) always exists and is not falsy\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$stringU might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 3
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 3
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Dacte.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$ICMSSN\\.$#"
+			count: 2
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$cteProc\\.$#"
+			count: 3
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$enderToma\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$infOutros\\.$#"
+			count: 4
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$protCTe\\.$#"
+			count: 4
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$qrCodMDFe\\.$#"
+			count: 3
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$rem\\.$#"
+			count: 3
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$respSeg\\.$#"
+			count: 4
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$toma\\.$#"
+			count: 16
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:\\$wCanhoto\\.$#"
+			count: 15
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:docOrigContinuacao\\(\\)\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:modalAereo\\(\\)\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:modalDutoviario\\(\\)\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:pModulo11\\(\\)\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:pYmd2dmy\\(\\)\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:canhoto\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:compValorServ\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:convertUnidTrafego\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:docCompl\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:impostos\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:infPrestacaoServico\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:modalAquaviario\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:modalFerr\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:modalRod\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:monta\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:observacoes\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:seguro\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\DacteOS\\:\\:tomador\\(\\) should return float\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Undefined variable\\: \\$tpServ$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$ICMSp might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$ICMSs might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$field in isset\\(\\) always exists and is not nullable\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$stringU might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 3
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 3
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/DacteOS.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\CTe\\\\Daevento\\:\\:\\$debugmode\\.$#"
+			count: 2
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\CTe\\\\Daevento\\:\\:header\\(\\) invoked with 4 parameters, 3 required\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Undefined variable\\: \\$situacao_externa$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Undefined variable\\: \\$tpEvento$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$texto might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/CTe/Daevento.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Common\\\\DaCommon\\:\\:\\$pdf\\.$#"
+			count: 1
+			path: src/Common/DaCommon.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\Common\\\\DaCommon\\:\\:monta\\(\\)\\.$#"
+			count: 1
+			path: src/Common/DaCommon.php
+
+		-
+			message: "#^Undefined variable\\: \\$orientação$#"
+			count: 1
+			path: src/Common/DaCommon.php
+
+		-
+			message: "#^Variable \\$theObj in empty\\(\\) always exists and is not falsy\\.$#"
+			count: 1
+			path: src/Legacy/Common.php
+
+		-
+			message: "#^Variable \\$theObj in isset\\(\\) always exists and is not nullable\\.$#"
+			count: 1
+			path: src/Legacy/Common.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Legacy\\\\Dom\\:\\:\\$erros\\.$#"
+			count: 1
+			path: src/Legacy/Dom.php
+
+		-
+			message: "#^Call to static method readFile\\(\\) on an unknown class NFePHP\\\\DA\\\\Legacy\\\\FilesFolders\\.$#"
+			count: 1
+			path: src/Legacy/Dom.php
+
+		-
+			message: "#^Instantiated class NFePHP\\\\DA\\\\Legacy\\\\Exception\\\\InvalidArgumentException not found\\.$#"
+			count: 2
+			path: src/Legacy/Dom.php
+
+		-
+			message: "#^Variable \\$child in empty\\(\\) always exists and is not falsy\\.$#"
+			count: 2
+			path: src/Legacy/Dom.php
+
+		-
+			message: "#^Variable \\$node in empty\\(\\) always exists and is not falsy\\.$#"
+			count: 1
+			path: src/Legacy/Dom.php
+
+		-
+			message: "#^Variable \\$parent in empty\\(\\) always exists and is not falsy\\.$#"
+			count: 3
+			path: src/Legacy/Dom.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Legacy\\\\FPDF\\\\FPDF\\:\\:\\$InFooter\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Legacy\\\\FPDF\\\\FPDF\\:\\:\\$InHeader\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Legacy\\\\FPDF\\\\FPDF\\:\\:\\$PageSizes\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$b2 might not be defined\\.$#"
+			count: 2
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$colspace might not be defined\\.$#"
+			count: 2
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$cw might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$desc might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$diff might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$enc might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$ls might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$name might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$originalsize might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$size1 might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$size2 might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$type might not be defined\\.$#"
+			count: 2
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$up might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Variable \\$ut might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf.php
+
+		-
+			message: "#^Constant FPDF_FONTPATH not found\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Constant FPDF_VERSION not found\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Function fileput_contents not found\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Variable \\$b2 might not be defined\\.$#"
+			count: 2
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Variable \\$cmapkey might not be defined\\.$#"
+			count: 2
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Variable \\$colspace might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Variable \\$ls might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/Fpdf181.php
+
+		-
+			message: "#^Variable \\$size1 might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/font/makefont/makefont.php
+
+		-
+			message: "#^Variable \\$size2 might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/FPDF/font/makefont/makefont.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Legacy\\\\Pdf\\:\\:\\$FontSize\\.$#"
+			count: 1
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\Legacy\\\\Pdf\\:\\:\\$angle\\.$#"
+			count: 1
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Call to an undefined method NFePHP\\\\DA\\\\Legacy\\\\Pdf\\:\\:_MBGetStringLength\\(\\)\\.$#"
+			count: 1
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Class NFePHP\\\\DA\\\\Legacy\\\\FPDF\\\\FPDF referenced with incorrect case\\: NFePHP\\\\DA\\\\Legacy\\\\FPDF\\\\Fpdf\\.$#"
+			count: 2
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\Legacy\\\\Pdf\\:\\:dashedHLine\\(\\) should return NFePHP\\\\DA\\\\Legacy\\\\none but return statement is missing\\.$#"
+			count: 1
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\Legacy\\\\Pdf\\:\\:dashedVLine\\(\\) should return NFePHP\\\\DA\\\\Legacy\\\\none but return statement is missing\\.$#"
+			count: 1
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Variable \\$b2 might not be defined\\.$#"
+			count: 2
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Variable \\$ls might not be defined\\.$#"
+			count: 1
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 4
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 6
+			path: src/Legacy/Pdf.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$CEP\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$CNPJ\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$CPF\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$IE\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$UF\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$UFFim\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$UFIni\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$aereo\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$aquav\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$cUnid\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$ciot\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$condutor\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$dhEmi\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$dhRecbto\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$emit\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$enderEmit\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$ferrov\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$ide\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$infCpl\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$infMDFe\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$infModal\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$mdfeProc\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$mod\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$nMDF\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$nro\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$qCT\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$qCTe\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$qCarga\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$qMDFe\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$qNF\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$qNFe\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$rodo\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$serie\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$tot\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$valePed\\.$#"
+			count: 5
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$veicReboque\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$veicTracao\\.$#"
+			count: 4
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$xBairro\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$xLgr\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$xMun\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:\\$xNome\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Result of method NFePHP\\\\DA\\\\MDFe\\\\Damdfe\\:\\:bodyMDFe\\(\\) \\(void\\) is used\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$altura might not be defined\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 3
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 2
+			path: src/MDFe/Damdfe.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\NFe\\\\Daevento\\:\\:monta\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Undefined variable\\: \\$tpEvento$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$maxH might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$maxW might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$texto might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Daevento.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$aFontTex\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$aFontTit\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$debugmode\\.$#"
+			count: 2
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$dom\\.$#"
+			count: 5
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$hPrint\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$logoAlign\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$numero_registro_dpec\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$orientacao\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfce\\:\\:\\$wPrint\\.$#"
+			count: 10
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Constructor of class NFePHP\\\\DA\\\\NFe\\\\Danfce has an unused parameter \\$emitToken\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Constructor of class NFePHP\\\\DA\\\\NFe\\\\Danfce has an unused parameter \\$idToken\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Constructor of class NFePHP\\\\DA\\\\NFe\\\\Danfce has an unused parameter \\$urlQR\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Undefined variable\\: \\$fonteDANFE$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Variable \\$endPos might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Variable \\$fonteDANFE in empty\\(\\) is never defined\\.$#"
+			count: 1
+			path: src/NFe/Danfce.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfe\\:\\:\\$detPag\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Access to an undefined property NFePHP\\\\DA\\\\NFe\\\\Danfe\\:\\:\\$nfeProc\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Method NFePHP\\\\DA\\\\NFe\\\\Danfe\\:\\:monta\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$endPos might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$nImgH might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$nImgW might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$tw might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$x1 might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$xImg might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$y1 might not be defined\\.$#"
+			count: 2
+			path: src/NFe/Danfe.php
+
+		-
+			message: "#^Variable \\$yImg might not be defined\\.$#"
+			count: 1
+			path: src/NFe/Danfe.php

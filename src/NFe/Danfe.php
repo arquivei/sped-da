@@ -28,6 +28,23 @@ class Danfe extends Common
 
     /** Fração da metade esquerda nos pares de ALÍQUOTAS e VALOR DOS TRIBUTOS (rótulos mais longos). */
     const FRACAO_PAR_ESQUERDA = 0.595;
+    /** Chaves de ReformaTributaria::tributosItem na coluna BASES DE CÁLCULO, na ordem de impressão. */
+    const BASES_TRIBUTO = ['ICMS', 'IBS/CBS', 'IBS/CBS MONO', 'MONO RETEN', 'IS', 'IS AD REM', 'IPI'];
+    /**
+     * Pares das colunas ALÍQUOTAS e VALOR DOS TRIBUTOS. Uma lista de chaves usa a primeira que existir no item.
+     * Os rótulos do monofásico só cabem na metade esquerda: cada um ocupa uma linha.
+     */
+    const PARES_TRIBUTO = [
+        ['ICMS', 'CBS'],
+        [['IBS UF', 'IBS MONO'], 'IPI'],
+        ['IBS MUN', 'IS'],
+        ['CBS MONO', null],
+        ['IBS RETEN', null],
+        ['CBS RETEN', null],
+        [null, 'IS AD REM'],
+    ];
+    /** Rótulos impressos diferentes da chave de ReformaTributaria::tributosItem. */
+    const ROTULOS_TRIBUTO = ['IS AD REM' => 'IS'];
 
     /**
      * alinhamento padrão do logo (C-Center)
@@ -259,6 +276,12 @@ class Danfe extends Common
      * @var ReformaTributaria
      */
     protected $rtc;
+    /**
+     * Valores comerciais de cada item (ReformaTributaria::valoresComerciais), na ordem de $this->det.
+     *
+     * @var array|null
+     */
+    protected $valoresComerciais = null;
     /**
      * Conteúdo de infNFeSupl/qrCode (ZX02), vazio se ausente
      *
@@ -1247,7 +1270,7 @@ class Danfe extends Common
                     $tsHora = !empty($this->nfeProc->getElementsByTagName("dhRecbto")->item(0)->nodeValue) ?
                         $this->toTimestamp(
                             $this->nfeProc->getElementsByTagName("dhRecbto")->item(0)->nodeValue
-                    ) : '';
+                        ) : '';
                     if ($texto != '') {
                         $texto .= "  -  " . date('d/m/Y H:i:s', $tsHora);
                     }
@@ -2277,13 +2300,22 @@ class Danfe extends Common
      */
     protected function impostoHelper($x, $y, $w, $h, $titulo, $campoImposto)
     {
-        $valorImposto = '0, 00';
         $the_field = $this->ICMSTot->getElementsByTagName($campoImposto)->item(0);
-        if (isset($the_field)) {
-            $the_value = $the_field->nodeValue;
-            if (!empty($the_value)) {
-                $valorImposto = number_format($the_value, 2, ",", ".");
-            }
+        $valor = isset($the_field) ? $the_field->nodeValue : null;
+        return $this->impostoValorHelper($x, $y, $w, $h, $titulo, $valor);
+    }
+
+    /**
+     * impostoValorHelper
+     * Desenha um campo do quadro CÁLCULO DO IMPOSTO com o valor informado.
+     *
+     * @return float Sugestão do $x do próximo imposto
+     */
+    protected function impostoValorHelper($x, $y, $w, $h, string $titulo, ?string $valor)
+    {
+        $valorImposto = '0, 00';
+        if (!empty($valor)) {
+            $valorImposto = number_format((float) $valor, 2, ",", ".");
         }
 
         $fontTitulo = ['font'=>$this->fontePadrao, 'size'=>6, 'style'=>''];
@@ -2347,7 +2379,17 @@ class Danfe extends Common
             $x = $this->impostoHelper($x, $y, $w, $h, "VALOR DO PIS", "vPIS");
         }
 
-        $x = $this->impostoHelper($x, $y, $w, $h, "V. TOTAL PRODUTOS", "vProd");
+        if ($this->rtc->possuiGrupos()) {
+            //NT 2026.010 4.10: soma dos VLR TOTAL impressos nos itens
+            //itens com indTot = 0 não compõem o total, como em ICMSTot/vProd
+            $vTotalProdutos = 0.0;
+            foreach ($this->valoresComerciaisNoTotal() as $valores) {
+                $vTotalProdutos += round($valores['vProd'], 2);
+            }
+            $x = $this->impostoValorHelper($x, $y, $w, $h, "V. TOTAL PRODUTOS", (string) $vTotalProdutos);
+        } else {
+            $x = $this->impostoHelper($x, $y, $w, $h, "V. TOTAL PRODUTOS", "vProd");
+        }
 
         //
 
@@ -2368,7 +2410,7 @@ class Danfe extends Common
         if ($this->exibirPIS) {
             $x = $this->impostoHelper($x, $y, $w, $h, "VALOR DA COFINS", "vCOFINS");
         }
-        $x = $this->impostoHelper($x, $y, $w, $h, "V. TOTAL DA NOTA", "vNF");
+        $x = $this->impostoValorHelper($x, $y, $w, $h, "V. TOTAL DA NOTA", $this->valorTotalNota());
 
         return ($y+$h);
     } //fim imposto
@@ -2931,6 +2973,16 @@ class Danfe extends Common
     }
 
     /**
+     * Rótulo impresso de uma chave de ReformaTributaria::tributosItem.
+     *
+     * @return string
+     */
+    protected function rotuloTributo($chave)
+    {
+        return isset(self::ROTULOS_TRIBUTO[$chave]) ? self::ROTULOS_TRIBUTO[$chave] : $chave;
+    }
+
+    /**
      * Linhas das colunas BASES DE CÁLCULO, ALÍQUOTAS e VALOR DOS TRIBUTOS (NT 2026.010 4.3).
      * Só entra o que existe no XML (NT 2026.010 4.4). Alíquotas e valores têm as mesmas linhas,
      * para ficarem alinhados: um par entra se qualquer uma das quatro informações existir.
@@ -2941,18 +2993,26 @@ class Danfe extends Common
     {
         $tributos = $this->rtc->tributosItem($det);
         $bases = [];
-        foreach (['ICMS', 'IBS/CBS', 'IS', 'IPI'] as $rotulo) {
-            if ($tributos[$rotulo] !== null && $tributos[$rotulo]['base'] !== null) {
-                $bases[] = [$rotulo, $tributos[$rotulo]['base']];
+        foreach (self::BASES_TRIBUTO as $chave) {
+            if ($tributos[$chave] !== null && $tributos[$chave]['base'] !== null) {
+                $bases[] = [$this->rotuloTributo($chave), $tributos[$chave]['base']];
             }
         }
         $aliquotas = [];
         $valores = [];
-        foreach ([['ICMS', 'CBS'], ['IBS UF', 'IPI'], ['IBS MUN', 'IS']] as $par) {
+        foreach (self::PARES_TRIBUTO as $par) {
             $linhaAliquota = [];
             $linhaValor = [];
-            foreach ($par as $rotulo) {
-                $tributo = $tributos[$rotulo];
+            foreach ($par as $alternativas) {
+                $tributo = null;
+                $rotulo = null;
+                foreach ((array) $alternativas as $chave) {
+                    if ($tributos[$chave] !== null) {
+                        $tributo = $tributos[$chave];
+                        $rotulo = $this->rotuloTributo($chave);
+                        break;
+                    }
+                }
                 $linhaAliquota[] = ($tributo !== null && $tributo['aliquota'] !== null)
                     ? [$rotulo, $tributo['aliquota']] : null;
                 $linhaValor[] = ($tributo !== null && $tributo['valor'] !== null)
@@ -3038,6 +3098,93 @@ class Danfe extends Common
     protected function itensCabemNaPagina($hUsado, $hDispo)
     {
         return ($hDispo - $hUsado) >= 1;
+    }
+
+    /**
+     * valoresComerciaisItens
+     * Valores comerciais de todos os itens, calculados uma vez por DANFE.
+     *
+     * @return array
+     */
+    protected function valoresComerciaisItens()
+    {
+        if ($this->valoresComerciais === null) {
+            $this->valoresComerciais = [];
+            foreach ($this->det as $det) {
+                $this->valoresComerciais[] = $this->rtc->valoresComerciais($det);
+            }
+        }
+        return $this->valoresComerciais;
+    }
+
+    /**
+     * vlrUnitComTributos
+     * Verdadeiro quando todos os itens têm VLR UNIT com IBS, CBS e IS (cabeçalho VLR UNIT COM TRIBUTOS).
+     *
+     * @return bool
+     */
+    /**
+     * Valores comerciais dos itens que compõem o total da nota (indTot diferente de 0, como em ICMSTot/vProd).
+     *
+     * @return array<int, array{vUnCom: float, vProd: float, comTributos: bool, tributos: float}>
+     */
+    protected function valoresComerciaisNoTotal()
+    {
+        $valores = [];
+        foreach ($this->valoresComerciaisItens() as $n => $item) {
+            $prod = $this->det->item($n)->getElementsByTagName('prod')->item(0);
+            if ($this->getTagValue($prod, 'indTot') !== '0') {
+                $valores[] = $item;
+            }
+        }
+        return $valores;
+    }
+
+    /**
+     * NT 2026.010 4.11: VALOR TOTAL DA NOTA comercial. Com vNFTot, coincide com ele. Sem vNFTot, é o
+     * valor final cobrado: vNF mais os tributos somados ao VLR TOTAL dos itens, que vNF não contém.
+     * Retorna null quando nenhum dos dois se aplica, e o DANFE mostra vNF.
+     */
+    protected function valorTotalNotaComercial()
+    {
+        $vNFTot = $this->rtc->valorTotalNota();
+        if ($vNFTot !== null) {
+            return $vNFTot;
+        }
+        $tributos = 0.0;
+        foreach ($this->valoresComerciaisNoTotal() as $valores) {
+            $tributos += round($valores['tributos'], 2);
+        }
+        if ($tributos <= 0) {
+            return null;
+        }
+        $vNF = $this->ICMSTot->getElementsByTagName('vNF')->item(0);
+        return (string) round((float) ($vNF === null ? 0 : $vNF->nodeValue) + $tributos, 2);
+    }
+
+    /**
+     * Valor total da nota impresso no quadro de totais e no canhoto: o comercial da NT 2026.010 4.11
+     * quando houver, senão vNF. Os dois lugares mostram o mesmo valor final ao adquirente.
+     */
+    protected function valorTotalNota()
+    {
+        $comercial = $this->rtc->possuiGrupos() ? $this->valorTotalNotaComercial() : null;
+        if ($comercial !== null) {
+            return $comercial;
+        }
+        $vNF = $this->ICMSTot->getElementsByTagName('vNF')->item(0);
+        return $vNF === null ? null : $vNF->nodeValue;
+    }
+
+    protected function vlrUnitComTributos()
+    {
+        $valores = $this->valoresComerciaisItens();
+        foreach ($valores as $item) {
+            if (!$item['comTributos']) {
+                return false;
+            }
+        }
+        return $valores !== [];
     }
 
     /**
@@ -3451,8 +3598,15 @@ class Danfe extends Common
         $h = 4;
         $fonte6 = ['font'=>$this->fontePadrao, 'size'=>6, 'style'=>''];
         $fonte7 = ['font'=>$this->fontePadrao, 'size'=>7, 'style'=>''];
+        $fontes = array_fill_keys(array_keys($cabecalhos), $fonte6);
+        if ($this->vlrUnitComTributos()) {
+            //NT 2026.010 4.4: duas linhas na altura do cabeçalho, na maior fonte em que COM TRIBUTOS cabe
+            $cabecalhos['vlrUnit'] = "VLR UNIT\nCOM TRIBUTOS";
+            $fontes['vlrUnit'] = ['size' => $this->tamanhoFonteQueCabe('COM TRIBUTOS', $col['vlrUnit'], 5, 4)]
+                + $fonte6;
+        }
         foreach ($cabecalhos as $coluna => $texto) {
-            $this->pdf->textBox($x, $y, $col[$coluna], $h, $texto, $fonte6, 'C', 'C', 0, '', false);
+            $this->pdf->textBox($x, $y, $col[$coluna], $h, $texto, $fontes[$coluna], 'C', 'C', 0, '', false);
             $x += $col[$coluna];
         }
         $this->pdf->line($oldX, $y+$h+1, $oldX + $w, $y+$h+1);
@@ -3510,15 +3664,16 @@ class Danfe extends Common
             $texto = ($qCom !== '' ? number_format($qCom, 4, ',', '.') : '') . "\n" . $this->getTagValue($prod, 'uCom');
             $this->pdf->textBox($x, $y, $col['qtdUn'], $h, $texto, $fonte6, 'T', 'C', 0, '');
             $x += $col['qtdUn'];
-            //VLR UNIT
+            //VLR UNIT e VLR TOTAL: com IBS, CBS e IS quando vItem os inclui (NT 2026.010 4.4)
+            $valores = $this->valoresComerciaisItens()[$i];
             $vUnCom = $this->getTagValue($prod, 'vUnCom');
-            $texto = $vUnCom !== '' ? number_format($vUnCom, 4, ',', '.') : '';
+            $texto = $vUnCom !== '' ? number_format($valores['vUnCom'], 4, ',', '.') : '';
             $fonte = ['size' => $this->tamanhoFonteQueCabe($texto, $col['vlrUnit'])] + $fonte7;
             $this->pdf->textBox($x, $y, $col['vlrUnit'], $h, $texto, $fonte, 'T', 'R', 0, '');
             $x += $col['vlrUnit'];
             //VLR TOTAL
             $vProd = $this->getTagValue($prod, 'vProd');
-            $texto = is_numeric($vProd) ? number_format($vProd, 2, ',', '.') : '';
+            $texto = is_numeric($vProd) ? number_format($valores['vProd'], 2, ',', '.') : '';
             $fonte = ['size' => $this->tamanhoFonteQueCabe($texto, $col['vlrTotal'])] + $fonte7;
             $sizeTotal = $this->pdf->textBox($x, $y, $col['vlrTotal'], $h, $texto, $fonte, 'T', 'R', 0, '');
             //desconto do item abaixo do VLR TOTAL, na fonte do [NCM ...], quebrando a linha se não couber
@@ -3801,7 +3956,6 @@ class Danfe extends Common
         $yVeic += $spaceItens;
         $texto = 'Distancia Entre Eixos(mm)..: '. $veiculoDistancia;
         $this->pdf->textBox($x, $yVeic, $w1+50, $h, $texto, $aFont, 'T', 'L', 0, '');
-
     }
 
     /**
@@ -4131,8 +4285,8 @@ class Danfe extends Common
         }
         $texto .= $this->ymdTodmy($dEmi) ." ";
         $texto .= "VALOR TOTAL: R$ ";
-        $texto .= !empty($this->ICMSTot->getElementsByTagName("vNF")->item(0)->nodeValue) ?
-            number_format($this->ICMSTot->getElementsByTagName("vNF")->item(0)->nodeValue, 2, ",", ".") . " " : '';
+        $vTotalNota = $this->valorTotalNota();
+        $texto .= !empty($vTotalNota) ? number_format((float) $vTotalNota, 2, ",", ".") . " " : '';
         $texto .= "DESTINATÁRIO: ";
         $texto .= $destinatario;
         if ($this->orientacao == 'P') {

@@ -10,7 +10,7 @@ namespace NFePHP\DA\Tests;
 use NFePHP\DA\MDFe\Damdfe;
 use PHPUnit\Framework\Assert;
 
-class DamdfeTest extends \PHPUnit_Framework_TestCase
+class DamdfeTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * @test
